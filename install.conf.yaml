@@ -73,9 +73,6 @@
     ~/.pi/agent/keybindings.json:
       create: true
       path: config/pi/agent/keybindings.json
-    ~/.pi-lens/config.json:
-      create: true
-      path: config/pi-lens/config.json
     ~/.pi/agent/extensions:
       create: true
       path: config/pi/agent/extensions
