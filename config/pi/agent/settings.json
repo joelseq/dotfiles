@@ -4,6 +4,14 @@
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-5.5",
   "defaultThinkingLevel": "medium",
+  "compaction": {
+    "enabled": true,
+    "modelOverrides": {
+      "anthropic/claude-opus-5-5": {
+        "reserveTokens": 700000
+      }
+    }
+  },
   "safety": {
     "enabled": true
   },
