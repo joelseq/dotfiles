@@ -26,6 +26,7 @@
     "npm:pi-context-view",
     "npm:pi-cache-graph",
     "npm:pi-navigator",
+    "npm:@narumitw/pi-codex-compact@0.57.4",
     "npm:@narumitw/pi-starship@0.70.7"
   ],
   "extensions": [
