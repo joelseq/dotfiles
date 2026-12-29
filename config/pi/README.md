@@ -31,6 +31,13 @@ After changing extensions/prompts/skills in a running Pi session, use `/reload`.
 
 Custom themes hot reload when the active theme file changes.
 
+## Starship footer
+
+`./install` copies the tracked `agent/pi-starship.toml` into `~/.pi/agent/`
+only when there is no local config. The extension requires a regular file,
+not a symlink. Use `/starship` to customize the footer, then copy the local
+TOML back into this repo to track your changes.
+
 ## Built-in MCP
 
 Use Pi 0.99 or later. Pi loads built-in MCP when the MCP adapter is absent.

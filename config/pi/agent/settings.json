@@ -25,6 +25,10 @@
     "npm:@ff-labs/pi-fff",
     "npm:pi-context-view",
     "npm:pi-cache-graph",
-    "npm:pi-navigator"
+    "npm:pi-navigator",
+    "npm:@narumitw/pi-starship@0.70.7"
+  ],
+  "extensions": [
+    "-extensions/statusline/index.ts"
   ]
 }

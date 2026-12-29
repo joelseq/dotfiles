@@ -100,3 +100,5 @@
 
 - shell:
     - [git submodule update --init --recursive, Installing submodules]
+    - command: 'test -e "$HOME/.pi/agent/pi-starship.toml" || install -m 600 config/pi/agent/pi-starship.toml "$HOME/.pi/agent/pi-starship.toml"'
+      description: Seed Pi Starship config without overwriting local presets
