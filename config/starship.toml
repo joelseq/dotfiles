@@ -1,0 +1,55 @@
+# Match the Gruvbox Rainbow palette in config/pi/agent/pi-starship.toml.
+# Keep Starship's default context modules on a separate row only when they produce output.
+format = """[](fg:orange)[  ](bold fg:fg bg:orange)\
+[](fg:orange bg:yellow)$directory\
+([](fg:yellow bg:aqua)$git_branch$git_commit$git_status)\
+[](fg:prev_bg)\
+(\n$all)$line_break$character"""
+right_format = "$cmd_duration"
+palette = "gruvbox_dark"
+
+[palettes.gruvbox_dark]
+fg = "#fbf1c7"
+bg = "#282828"
+orange = "#d65d0e"
+yellow = "#d79921"
+aqua = "#689d6a"
+blue = "#458588"
+green = "#b8bb26"
+red = "#fb4934"
+
+[directory]
+format = "[ $path$read_only ]($style)"
+style = "bold fg:bg bg:yellow"
+truncation_length = 2
+truncation_symbol = "…/"
+truncate_to_repo = false
+read_only = " "
+
+[git_branch]
+format = "[ $symbol$branch ]($style)"
+style = "fg:bg bg:aqua"
+symbol = " "
+truncation_length = 18
+truncation_symbol = "…"
+only_attached = true
+
+[git_commit]
+format = "[  $hash ]($style)"
+style = "fg:bg bg:aqua"
+only_detached = true
+
+[git_status]
+format = "([$all_status$ahead_behind ]($style))"
+style = "fg:bg bg:aqua"
+
+[character]
+success_symbol = "[❯](bold fg:green)"
+error_symbol = "[❯](bold fg:red)"
+vimcmd_symbol = "[❮](bold fg:green)"
+
+[cmd_duration]
+min_time = 0
+show_milliseconds = true
+format = "[](fg:blue)[ $duration ]($style)[](fg:blue)"
+style = "fg:fg bg:blue"

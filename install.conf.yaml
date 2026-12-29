@@ -9,6 +9,9 @@
     ~/.zshrc: zshrc
     ~/.vimrc: vimrc
     ~/env.sh: env.sh
+    ~/.config/starship.toml:
+      create: true
+      path: config/starship.toml
     ~/.config/alacritty:
       create: true
       path: config/alacritty
